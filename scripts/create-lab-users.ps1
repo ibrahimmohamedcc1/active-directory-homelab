@@ -9,7 +9,8 @@
 #>
 
 $DomainDnsName = (Get-ADDomain).DNSRoot
-$SecurePassword = ConvertTo-SecureString "L@bPass2026!" -AsPlainText -Force
+# Prompt for the initial password at run time so no password is stored in this file.
+$SecurePassword = Read-Host -Prompt "Enter the initial password for the new users" -AsSecureString
 
 $Users = @(
     @{

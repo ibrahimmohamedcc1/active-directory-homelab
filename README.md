@@ -23,9 +23,10 @@ An educational project that demonstrates practical systems administration and ne
 - [x] Create domain user accounts
 - [x] Install Windows 11 on CLIENT-01
 - [ ] Join CLIENT-01 to homelab.test (in progress)
+- [x] Configure the "Workstation Security Policy" GPO (password and lockout settings; client-side verification pending)
 - [ ] Security groups
 - [ ] Verify DNS configuration
-- [ ] Automate user creation with PowerShell
+- [ ] Automate user creation with PowerShell (script written, not yet run)
 
 ## Screenshots
 
@@ -50,7 +51,7 @@ An educational project that demonstrates practical systems administration and ne
 *Inspecting the domain with `Get-ADDomain` and creating the HR and Employees OUs with `New-ADOrganizationalUnit`. A typo in the third command (Finance) produced an error, kept here as a troubleshooting example.*
 
 ![ADUC new user wizard](screenshots/07-aduc-new-user-wizard.png)
-![ADUC new user password options](screenshots/08-aduc-new-user-password-options.png)
+![ADUC new user account options](screenshots/08-aduc-new-user-account-options.png)
 *Creating a domain user in Active Directory Users and Computers (homelab.test/Users).*
 
 ### Client (CLIENT-01)
@@ -61,7 +62,7 @@ An educational project that demonstrates practical systems administration and ne
 ![CLIENT-01 network troubleshooting](screenshots/10-client-01-network-troubleshooting.png)
 *Windows 11 setup showing no network adapter; browsing the installation media for a driver.*
 
-![CLIENT-01 domain join credentials prompt](screenshots/11-client-01-domain-join-credentials-prompt.png)
+![CLIENT-01 domain join prompt](screenshots/11-client-01-domain-join-prompt.png)
 *Domain join prompt asking for an account authorized to join homelab.test.*
 
 ## Skills Demonstrated
@@ -75,7 +76,9 @@ An educational project that demonstrates practical systems administration and ne
 
 ## Repository Structure
 
-- documentation/ - notes, troubleshooting and the user-creation script
+- [documentation/lab-setup.md](documentation/lab-setup.md) - environment, domain and network settings
+- [documentation/group-policy.md](documentation/group-policy.md) - Workstation Security Policy settings
+- [scripts/create-lab-users.ps1](scripts/create-lab-users.ps1) - creates baseline test users per OU (prompts for the password)
 - screenshots/ - lab screenshots
 
 ## Notes
