@@ -1,0 +1,34 @@
+# Virtual machine files
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.vbox-prev
+*.sav
+Snapshots/
+Logs/
+VirtualBox VMs/
+
+# Installers / ISOs
+*.iso
+*.ova
+*.ovf
+
+# Active Directory database and exports
+ntds.dit
+*.dit
+*.csv
+
+# Secrets
+*.pem
+*.key
+*.pfx
+*.env
+*password*
+*credential*
+*secret*
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
