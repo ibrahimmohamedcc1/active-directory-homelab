@@ -18,12 +18,51 @@ An educational project that demonstrates practical systems administration and ne
 - [x] Install VirtualBox and create the virtual machines
 - [x] Install Windows Server on AD-DC-01
 - [x] Install Active Directory Domain Services (AD DS)
+- [x] Promote AD-DC-01 to a domain controller for homelab.test
+- [x] Create Organizational Units with PowerShell (HR, Employees)
 - [x] Create domain user accounts
 - [x] Install Windows 11 on CLIENT-01
 - [ ] Join CLIENT-01 to homelab.test (in progress)
-- [ ] Organizational Units (OUs) and security groups
+- [ ] Security groups
 - [ ] Verify DNS configuration
 - [ ] Automate user creation with PowerShell
+
+## Screenshots
+
+### Domain controller (AD-DC-01)
+
+![AD-DC-01 virtual machine details in VirtualBox](screenshots/01-virtualbox-ad-dc-01-vm-details.png)
+*AD-DC-01 virtual machine in VirtualBox.*
+
+![Windows Server setup, select image](screenshots/02-windows-server-setup-select-image.png)
+*Installing Windows Server on AD-DC-01.*
+
+![AD DS installation succeeded](screenshots/03-adds-installation-succeeded.png)
+*Active Directory Domain Services role installed through Server Manager.*
+
+![AD DS configuration, domain controller options](screenshots/04-adds-config-domain-controller-options.png)
+*Promoting the server to a domain controller: DNS server and Global Catalog selected.*
+
+![AD DS configuration, prerequisites check](screenshots/05-adds-config-prerequisites-check.png)
+*Prerequisites check passed before installation.*
+
+![PowerShell: creating Organizational Units](screenshots/06-powershell-create-organizational-units.png)
+*Inspecting the domain with `Get-ADDomain` and creating the HR and Employees OUs with `New-ADOrganizationalUnit`. A typo in the third command (Finance) produced an error, kept here as a troubleshooting example.*
+
+![ADUC new user wizard](screenshots/07-aduc-new-user-wizard.png)
+![ADUC new user password options](screenshots/08-aduc-new-user-password-options.png)
+*Creating a domain user in Active Directory Users and Computers (homelab.test/Users).*
+
+### Client (CLIENT-01)
+
+![CLIENT-01 VM system settings](screenshots/09-client-01-vm-system-settings.png)
+*CLIENT-01 configured for Windows 11 (UEFI, Secure Boot, TPM 2.0).*
+
+![CLIENT-01 network troubleshooting](screenshots/10-client-01-network-troubleshooting.png)
+*Windows 11 setup showing no network adapter; browsing the installation media for a driver.*
+
+![CLIENT-01 domain join credentials prompt](screenshots/11-client-01-domain-join-credentials-prompt.png)
+*Domain join prompt asking for an account authorized to join homelab.test.*
 
 ## Skills Demonstrated
 
@@ -36,9 +75,8 @@ An educational project that demonstrates practical systems administration and ne
 
 ## Repository Structure
 
-- docs/ - notes and guides
+- documentation/ - notes, troubleshooting and the user-creation script
 - screenshots/ - lab screenshots
-- scripts/ - PowerShell scripts
 
 ## Notes
 
