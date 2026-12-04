@@ -60,7 +60,7 @@ An educational project that demonstrates practical systems administration and ne
 *CLIENT-01 configured for Windows 11 (UEFI, Secure Boot, TPM 2.0).*
 
 ![CLIENT-01 network troubleshooting](screenshots/10-client-01-network-troubleshooting.png)
-*Windows 11 setup showing no network adapter; browsing the installation media for a driver.*
+*Windows 11 setup showing "Unidentified network, No Internet" and a driver search on the installation media. See the [troubleshooting log](documentation/troubleshooting.md).*
 
 ![CLIENT-01 domain join prompt](screenshots/11-client-01-domain-join-prompt.png)
 *Domain join prompt asking for an account authorized to join homelab.test.*
@@ -73,11 +73,13 @@ An educational project that demonstrates practical systems administration and ne
 - User and account administration
 - DNS and basic networking
 - PowerShell scripting (in progress)
+- Troubleshooting and documenting problems
 
 ## Repository Structure
 
 - [documentation/lab-setup.md](documentation/lab-setup.md) - environment, domain and network settings
 - [documentation/group-policy.md](documentation/group-policy.md) - Workstation Security Policy settings
+- [documentation/troubleshooting.md](documentation/troubleshooting.md) - problems hit during the build and how they were handled
 - [scripts/create-lab-users.ps1](scripts/create-lab-users.ps1) - creates baseline test users per OU (prompts for the password)
 - screenshots/ - lab screenshots
 
